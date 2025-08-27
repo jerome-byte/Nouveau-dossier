@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-size: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: blanchedalmond;
+    color: black;
+}
+
+header{
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: center;
+    background-color:blueviolet;
+    color: wheat;
+    padding: 1rem;
+    width: 100%;
+    position: fixed;
+}
+
+nav ul{
+    display: flex;
+    margin-right: 2rem;
+    gap: 2rem;
+    
+}
+
+nav ul li {
+    list-style: none;
+}   
+
+nav ul li a{
+    color: beige;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 10px;
+    transition: color 0.5s ease;
+    
+}
+
+nav ul li a:hover{
+    color: violet;
+}
